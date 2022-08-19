@@ -1,18 +1,3 @@
-Welcome to the fow-competitive-plugin wiki!
-
-## How to install the plugin
-1. Install Chrome Browser ([Download page](https://www.google.com/chrome/))
-2. Enable Developer mode ([How to enable dev mode](https://developer.chrome.com/docs/extensions/mv3/faq/#faq-dev-01)) 
-    > You will need the Developer mode enabled to install the plugin, since it is not officially published in Extension Store
-3. Download the latest version of the plugin's code ([Release page](https://github.com/simpleAndrew/fow-competitive-plugin/releases))
-    > Pick the latest release, click Assets and download the plugin's code.
-4. Unarchive the plugin on your local disk
-5. Go to Chrome Extension page, click "Load Unpacked" button and select the folder with downloaded plugin.
-
-That's it. The plugin is installed
-
-## How to use the plugin
-
 Start building your force in the forces.flamesofwar.com. As soon as you open a unit that has unmodified points plugin will automatically adjust them on the page and mark adjusted points with "*" symbol. If you hover the cursor over the adjusted cost, pop-up will show the original point cost.
 
   > <img width="397" alt="Screenshot 2022-08-18 at 20 24 43" src="https://user-images.githubusercontent.com/1022228/185467286-ed41ca62-cc60-450d-8cac-2fd466e215c6.png">
