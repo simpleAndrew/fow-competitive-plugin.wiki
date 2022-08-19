@@ -10,7 +10,8 @@
     
 
 3. Download the latest version of the plugin's code ([Release page](https://github.com/simpleAndrew/fow-competitive-plugin/releases))
-    > Pick the latest release, click Assets and download the plugin's code.
+    * Pick the latest release, click Assets and download the plugin's code.
+    * Alternatively, you can download the [latest unreleased version](https://github.com/simpleAndrew/fow-competitive-plugin/archive/refs/heads/master.zip) that contains the freshest fixes. This is useful while the plugin is under development.
 4. Unarchive the plugin on your local disk
 5. Go to Chrome Extension page, click "Load Unpacked" button and select the folder with downloaded plugin.
 
