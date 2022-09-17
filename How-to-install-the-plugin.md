@@ -22,3 +22,16 @@
 
 
 That's it. The plugin is installed
+
+# How to update the plugin
+1. Download the new version of the plugin (following instructions above)
+1. Replace old unpacked extension files with the new ones
+   * Open folder with installed plugin files
+   * Remove all the files
+   * Move new unpacked files into now empty folder
+1. Go to Extensions Management page 
+   * in menu "Chrome -> Preferences -> Extension" OR
+   * open a new tab and paste in there `chrome://extensions/` - it will open Extension Management page immediately
+1. Refresh the plugin
+   * <img width="414" alt="Screenshot 2022-09-17 at 10 54 11" src="https://user-images.githubusercontent.com/1022228/190848942-915cc5ff-a27c-4b2c-af83-c462e4b56617.png">
+
